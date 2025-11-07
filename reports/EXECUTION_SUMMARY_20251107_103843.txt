@@ -1,0 +1,88 @@
+
+================================================================================
+DEPENDENCY UPGRADE TEST - EXECUTION SUMMARY REPORT
+================================================================================
+Generated: 2025-11-07 10:38:43
+
+TEST CONFIGURATION
+--------------------------------------------------------------------------------
+Original requirements.txt contains 10 packages:
+  • pandas==1.3.0
+  • numpy==1.20.0
+  • requests==2.24.0
+  • matplotlib==3.3.0
+  • scipy==1.5.0
+  • scikit-learn==0.24.0
+  • flask==1.1.0
+  • jinja2==2.11.0
+  • click==7.1.0
+  • urllib3==1.25.0
+
+TEST EXECUTION RESULTS
+--------------------------------------------------------------------------------
+✓ Backup created: requirements.txt.backup.20251107_103334
+✓ Diff report generated: dependency_diff_20251107_103712.txt
+  Summary: 2 upgraded, 0 new, 3 unchanged
+✓ JSON report generated: dependency_diff_20251107_103712.json
+✓ Validation report generated: validation_report_20251107_103802.txt
+
+KEY FINDINGS
+--------------------------------------------------------------------------------
+Total packages in original requirements: 10
+Successfully installed/maintained: 5
+Failed to install: 5
+
+Package changes detected: 7
+  • pandas: 1.3.0 -> NOT INSTALLED
+  • numpy: 1.20.0 -> NOT INSTALLED
+  • matplotlib: 3.3.0 -> NOT INSTALLED
+  • scipy: 1.5.0 -> NOT INSTALLED
+  • scikit-learn: 0.24.0 -> NOT INSTALLED
+  ... and 2 more changes
+
+WARNINGS & ISSUES DETECTED
+--------------------------------------------------------------------------------
+⚠ 5 packages failed to install (dependency conflicts or build issues)
+⚠ Dependency compatibility issues detected
+  - pip-audit 2.9.0 has requirement requests>=2.31.0, but you have requests 2.24.0.
+  - requests 2.24.0 has requirement urllib3!=1.25.0,!=1.25.1,<1.26,>=1.21.1, but you have urllib3 1.25.
+⚠ Final validation failed - see validation report for details
+
+RECOMMENDATIONS
+--------------------------------------------------------------------------------
+1. Review the generated reports in the 'reports' directory:
+   - dependency_diff_*.txt: Detailed version changes
+   - dependency_diff_*.json: Machine-readable format
+   - validation_report_*.txt: Detailed validation results
+
+2. For packages that failed to install:
+   - These are very old versions with build dependencies no longer available
+   - Consider upgrading to more recent stable versions
+   - Run: pip install --upgrade pandas numpy matplotlib scipy
+
+3. To resolve dependency conflicts:
+   - Update packages to compatible versions
+   - Use: python -m pip install --upgrade -r requirements.txt
+   - Review pip check output for detailed conflicts
+
+4. For reproducible environments:
+   - Use the generated backup in the 'backups' directory
+   - Pin all transitive dependencies using pip freeze
+   - Run: pip freeze > requirements-locked.txt
+
+================================================================================
+FILES GENERATED
+================================================================================
+
+REPORTS/ (4 files)
+  • dependency_diff_20251107_103712.json (1.3 KB)
+  • dependency_diff_20251107_103712.txt (0.9 KB)
+  • validation_report_20251107_103737.txt (0.0 KB)
+  • validation_report_20251107_103802.txt (5.6 KB)
+
+BACKUPS/ (1 files)
+  • requirements.txt.backup.20251107_103334 (0.2 KB)
+
+================================================================================
+END OF REPORT
+================================================================================
