@@ -1,0 +1,4 @@
+Package              Version Latest Type
+-------------------- ------- ------ -----
+cyclonedx-python-lib 9.1.0   11.5.0 wheel
+safety-schemas       0.0.16  0.0.17 wheel
