@@ -1,0 +1,19 @@
+Checking pandas==1.2.0
+Candidate pandas==1.5.3 has no wheel on PyPI (skipping apply unless --force)
+Suggest upgrade pandas: 1.2.0 -> 1.5.3 (no-wheel)
+Checking numpy==1.19.2
+Candidate numpy==1.26.4 has no wheel on PyPI (skipping apply unless --force)
+Suggest upgrade numpy: 1.19.2 -> 1.26.4 (no-wheel)
+Checking requests==2.24.0
+Candidate requests==2.32.5 has no wheel on PyPI (skipping apply unless --force)
+Suggest upgrade requests: 2.24.0 -> 2.32.5 (no-wheel)
+Checking PyYAML==5.3.1
+Candidate PyYAML==5.4.1 has no wheel on PyPI (skipping apply unless --force)
+Suggest upgrade PyYAML: 5.3.1 -> 5.4.1 (no-wheel)
+Checking certifi==2019.11.28
+No upgrade for certifi (up-to-date)
+Skipping apply of pandas==1.5.3 due to missing wheel (use --force to override)
+Skipping apply of numpy==1.26.4 due to missing wheel (use --force to override)
+Skipping apply of requests==2.32.5 due to missing wheel (use --force to override)
+Skipping apply of PyYAML==5.4.1 due to missing wheel (use --force to override)
+Applied suggested requirements to requirements.txt (skipping no-wheel candidates unless forced)

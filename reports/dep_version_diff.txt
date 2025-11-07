@@ -1,0 +1,9 @@
+Differences between before requirements and installed packages:
+pandas: before=1.5.3 -> installed=None
+numpy: before=1.26.4 -> installed=None
+flask: before=1.1.4 -> installed=None
+urllib3: before=1.26.20 -> installed=2.5.0
+pyyaml: before=5.4.1 -> installed=None
+cryptography: before=2.9.2 -> installed=None
+jinja2: before=2.11.3 -> installed=None
+certifi: before=2019.11.28 -> installed=2025.10.5
