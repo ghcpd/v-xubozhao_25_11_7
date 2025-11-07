@@ -1,0 +1,11 @@
+pip-audit (before) run output (truncated)
+
+Encountered error while generating package metadata for numpy when attempting to analyze requirements.txt.
+Error excerpt:
+
+  ModuleNotFoundError: No module named 'distutils.msvccompiler'
+
+This occurred because pip-audit spins up an isolated environment and attempts to resolve/install packages from the
+requirements file; legacy packages like numpy 1.14 require platform build tools (MSVC) or a wheel, which are not
+available in this environment. To avoid build errors, run pip-audit on a machine with appropriate build toolchains
+or use wheels / newer package versions.

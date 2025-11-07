@@ -1,0 +1,62 @@
+{
+  "requests": {
+    "old": "2.24.0",
+    "new": "2.32.5",
+    "latest": "2.32.5",
+    "note": "same-major upgrade"
+  },
+  "urllib3": {
+    "old": "1.22",
+    "new": null,
+    "latest": "2.5.0",
+    "note": "newer major available (latest 2.5.0)"
+  },
+  "flask": {
+    "old": "0.12",
+    "new": null,
+    "latest": "3.1.2",
+    "note": "newer major available (latest 3.1.2)"
+  },
+  "django": {
+    "old": "1.11.29",
+    "new": null,
+    "latest": "5.2.8",
+    "note": "newer major available (latest 5.2.8)"
+  },
+  "numpy": {
+    "old": "1.20.0",
+    "new": null,
+    "latest": "2.3.4",
+    "note": "newer major available (latest 2.3.4)"
+  },
+  "sqlalchemy": {
+    "old": "1.0.13",
+    "new": null,
+    "latest": "2.0.44",
+    "note": "newer major available (latest 2.0.44)"
+  },
+  "pytest": {
+    "old": "3.0.0",
+    "new": null,
+    "latest": "8.4.2",
+    "note": "newer major available (latest 8.4.2)"
+  },
+  "Jinja2": {
+    "old": "2.8",
+    "new": null,
+    "latest": "3.1.6",
+    "note": "newer major available (latest 3.1.6)"
+  },
+  "pandas": {
+    "old": "1.3.0",
+    "new": null,
+    "latest": "2.3.3",
+    "note": "newer major available (latest 2.3.3)"
+  },
+  "matplotlib": {
+    "old": "3.3.0",
+    "new": "3.10.7",
+    "latest": "3.10.7",
+    "note": "same-major upgrade"
+  }
+}

@@ -1,0 +1,11 @@
+pip-audit (after) run output (truncated)
+
+Similar metadata-generation errors occurred while analyzing updated_requirements.txt due to legacy numpy source builds.
+
+Error excerpt:
+
+  ModuleNotFoundError: No module named 'distutils.msvccompiler'
+
+Recommendation: install the "build tools for Visual Studio" or analyze using a container/CI runner that has precompiled
+wheels available for the target platform. Alternatively, upgrade numpy to a newer release series that provides wheels for
+your Python minor version.
