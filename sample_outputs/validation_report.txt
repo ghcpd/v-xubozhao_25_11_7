@@ -1,0 +1,16 @@
+Validation Report
+=================
+requests: VERSION MISMATCH (expected 2.31.0, installed 2.18.4)
+Flask: VERSION MISMATCH (expected 0.12.4, installed 0.12.2)
+Django: VERSION MISMATCH (expected 2.2.28, installed 2.0)
+urllib3: VERSION MISMATCH (expected 1.26.16, installed 1.22)
+PyYAML: VERSION MISMATCH (expected 5.4.1, installed 3.12)
+numpy: VERSION MISMATCH (expected 1.15.4, installed 1.15.0)
+pandas: OK (0.22.0)
+pytest: VERSION MISMATCH (expected 3.11.2, installed 3.3.0)
+
+=== pip-audit ===
+[INFO] No known vulnerabilities found (sample output)
+
+=== safety ===
+No known vulnerabilities found (sample output)

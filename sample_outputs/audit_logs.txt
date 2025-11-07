@@ -1,0 +1,15 @@
+=== pip-audit output ===
+Checking installed packages for known vulnerabilities...
+[INFO] No known vulnerabilities found (sample output)
+
+=== safety output ===
+No known vulnerabilities found (sample output)
+
+=== pip list --outdated ===
+Package    Version Latest   Type
+requests   2.18.4  2.31.0   wheel
+Flask      0.12.2  0.12.4   wheel
+urllib3    1.22    1.26.16  wheel
+PyYAML     3.12    5.4.1    wheel
+numpy      1.15.0  1.15.4   wheel
+pytest     3.3.0   3.11.2   wheel

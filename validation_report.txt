@@ -1,0 +1,43 @@
+Validation Report
+=================
+requests: OK (2.32.5)
+Flask: MISSING (expected 0.12.5)
+Django: MISSING (expected 2.2.28)
+urllib3: VERSION MISMATCH (expected 1.26.20, installed 2.5.0)
+PyYAML: MISSING (expected 3.13)
+numpy: MISSING (expected 1.26.4)
+pandas: MISSING (expected 0.25.3)
+pytest: MISSING (expected 3.10.1)
+
+=== pip-audit ===
+
+
+=== safety ===
+
+
++===========================================================================================================================================================================================+
+
+
+DEPRECATED: this command (`check`) has been DEPRECATED, and will be unsupported beyond 01 June 2024.
+
+
+We highly encourage switching to the new `scan` command which is easier to use, more powerful, and can be set up to mimic the deprecated command if required.
+
+
++===========================================================================================================================================================================================+
+
+
+
+
++===========================================================================================================================================================================================+
+
+
+DEPRECATED: this command (`check`) has been DEPRECATED, and will be unsupported beyond 01 June 2024.
+
+
+We highly encourage switching to the new `scan` command which is easier to use, more powerful, and can be set up to mimic the deprecated command if required.
+
+
++===========================================================================================================================================================================================+
+
+
