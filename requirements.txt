@@ -2,3 +2,11 @@ pandas==1.3.0
 numpy==1.20.0
 requests==2.24.0
 matplotlib==3.3.0
+
+# added test packages to create outdated and vulnerable dependencies
+django==2.2.0
+flask==1.1.1
+PyYAML==3.13
+urllib3==1.25.11
+cryptography==2.8
+boto3==1.14.0
