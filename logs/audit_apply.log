@@ -1,0 +1,72 @@
+Checking pandas==1.2.0
+Suggest upgrade pandas: 1.2.0 -> 1.5.3 (minor/patch)
+Checking numpy==1.19.2
+Suggest upgrade numpy: 1.19.2 -> 1.26.4 (minor/patch)
+Checking requests==2.24.0
+Suggest upgrade requests: 2.24.0 -> 2.32.5 (minor/patch)
+Checking Flask==1.1.1
+Suggest upgrade Flask: 1.1.1 -> 1.1.4 (minor/patch)
+Checking urllib3==1.25.11
+Suggest upgrade urllib3: 1.25.11 -> 1.26.20 (minor/patch)
+Checking PyYAML==5.3.1
+Suggest upgrade PyYAML: 5.3.1 -> 5.4.1 (minor/patch)
+Checking cryptography==2.8
+Suggest upgrade cryptography: 2.8 -> 2.9.2 (minor/patch)
+Checking Jinja2==2.10.1
+Suggest upgrade Jinja2: 2.10.1 -> 2.11.3 (minor/patch)
+Checking certifi==2019.11.28
+No upgrade for certifi (up-to-date)
+Checking pandas==1.5.3
+No upgrade for pandas (up-to-date)
+Checking numpy==1.26.4
+No upgrade for numpy (up-to-date)
+Checking requests==2.32.5
+No upgrade for requests (up-to-date)
+Checking Flask==1.1.4
+No upgrade for Flask (up-to-date)
+Checking urllib3==1.26.20
+No upgrade for urllib3 (up-to-date)
+Checking PyYAML==5.4.1
+No upgrade for PyYAML (up-to-date)
+Checking cryptography==2.9.2
+No upgrade for cryptography (up-to-date)
+Checking Jinja2==2.11.3
+No upgrade for Jinja2 (up-to-date)
+Checking certifi==2019.11.28
+No upgrade for certifi (up-to-date)
+Checking pandas==1.5.3
+No upgrade for pandas (up-to-date)
+Checking numpy==1.26.4
+No upgrade for numpy (up-to-date)
+Checking requests==2.32.5
+No upgrade for requests (up-to-date)
+Checking Flask==1.1.4
+No upgrade for Flask (up-to-date)
+Checking urllib3==1.26.20
+No upgrade for urllib3 (up-to-date)
+Checking PyYAML==5.4.1
+No upgrade for PyYAML (up-to-date)
+Checking cryptography==2.9.2
+No upgrade for cryptography (up-to-date)
+Checking Jinja2==2.11.3
+No upgrade for Jinja2 (up-to-date)
+Checking certifi==2019.11.28
+No upgrade for certifi (up-to-date)
+Checking pandas==1.5.3
+No upgrade for pandas (up-to-date)
+Checking numpy==1.26.4
+No upgrade for numpy (up-to-date)
+Checking requests==2.32.5
+No upgrade for requests (up-to-date)
+Checking Flask==1.1.4
+No upgrade for Flask (up-to-date)
+Checking urllib3==1.26.20
+No upgrade for urllib3 (up-to-date)
+Checking PyYAML==5.4.1
+No upgrade for PyYAML (up-to-date)
+Checking cryptography==2.9.2
+No upgrade for cryptography (up-to-date)
+Checking Jinja2==2.11.3
+No upgrade for Jinja2 (up-to-date)
+Checking certifi==2019.11.28
+No upgrade for certifi (up-to-date)
