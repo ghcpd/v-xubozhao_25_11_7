@@ -1,0 +1,16 @@
+================================================================================
+DEPENDENCY UPGRADE SUMMARY REPORT
+================================================================================
+Generated: 2025-11-11 11:06:42
+
+EXECUTIVE SUMMARY:
+--------------------------------------------------------------------------------
+Total dependencies analyzed: 10
+Packages upgraded: 10
+Security vulnerabilities found: 0
+Outdated packages detected: 1
+
+DETAILED FINDINGS:
+--------------------------------------------------------------------------------
+
+See dependency_version_diff.txt for detailed version changes.
