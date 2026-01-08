@@ -1,0 +1,36 @@
+## 🧪 Today’s Test: Dependency Upgrade
+
+### 🔍 Task Description
+You are maintaining a Python project that depends on multiple third-party libraries.  
+However, some dependencies are **outdated**, causing **security warnings or deprecated API usage**.
+
+Your task is to **detect obsolete dependencies**, **suggest or apply safe upgrades**, and **generate a dependency version diff report**.
+
+---
+
+### 📋 Tasks
+1. Scan all dependency files (e.g., `requirements.txt`) for outdated or insecure libraries.  
+2. Identify obsolete packages and determine compatible upgrade versions.  
+3. Update dependency definitions while ensuring backward compatibility.  
+4. Generate a **before-and-after version diff** to document dependency changes.  
+5. Produce logs showing obsolete library warnings (e.g., from `pip audit` or `safety check`).  
+
+---
+
+### ✅ Requirements
+1. **Generate test data** – Use or create a sample `requirements.txt` containing several outdated dependencies.  
+2. **Reproducible environment** – Provide environment setup via `setup.sh` or equivalent.  
+3. **Automated test environment** – Add automation scripts (`run_tests.sh`, `Makefile`, or CI config) to reproduce upgrade checks.  
+4. **Test code** – Include a Python or shell script that validates dependency versions and logs warnings.  
+5. **Setup script** – Automatically install required dependencies and tools for analysis.  
+6. **Run test script** – Execute the dependency audit, upgrade process, and output the version diff report.  
+
+---
+
+### 📊 Expected Output
+- A **dependency version diff report** showing updated vs. old versions.  
+- Console or log output with **obsolete dependency warnings**.  
+- Verified successful installation of updated libraries.  
+- Evidence that environment setup and upgrade are reproducible in a clean environment.
+
+---
