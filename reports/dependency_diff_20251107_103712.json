@@ -1,0 +1,61 @@
+{
+  "timestamp": "2025-11-07T10:37:12.804126",
+  "old_requirements": {
+    "pandas": "1.3.0",
+    "numpy": "1.20.0",
+    "requests": "2.24.0",
+    "matplotlib": "3.3.0",
+    "scipy": "1.5.0",
+    "scikit-learn": "0.24.0",
+    "flask": "1.1.0",
+    "jinja2": "2.11.0",
+    "click": "7.1.0",
+    "urllib3": "1.25.0"
+  },
+  "new_requirements": {
+    "click": "7.1",
+    "flask": "1.1.0",
+    "jinja2": "2.11.0",
+    "requests": "2.24.0",
+    "urllib3": "1.25"
+  },
+  "changes": {
+    "upgraded": [
+      {
+        "package": "pandas",
+        "old_version": "1.3.0",
+        "new_version": "NOT INSTALLED"
+      },
+      {
+        "package": "numpy",
+        "old_version": "1.20.0",
+        "new_version": "NOT INSTALLED"
+      },
+      {
+        "package": "matplotlib",
+        "old_version": "3.3.0",
+        "new_version": "NOT INSTALLED"
+      },
+      {
+        "package": "scipy",
+        "old_version": "1.5.0",
+        "new_version": "NOT INSTALLED"
+      },
+      {
+        "package": "scikit-learn",
+        "old_version": "0.24.0",
+        "new_version": "NOT INSTALLED"
+      },
+      {
+        "package": "click",
+        "old_version": "7.1.0",
+        "new_version": "7.1"
+      },
+      {
+        "package": "urllib3",
+        "old_version": "1.25.0",
+        "new_version": "1.25"
+      }
+    ]
+  }
+}
